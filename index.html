@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>十个人的 2026｜亲历、判断与 2027 预测</title>
+<style>
+:root{--paper:#faf7f0;--ink:#1b2c39;--wine:#963d2a;--rule:#d6cfc1;--quiet:#55626a;
+--serif:Georgia,'Songti SC','STSong','Noto Serif CJK SC',serif}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.98 'PingFang SC','Microsoft YaHei',sans-serif}
+header,main,footer{width:min(1030px,90%);margin:auto}
+a{color:inherit;text-underline-offset:5px}
+a:hover,a:focus-visible{color:var(--wine)}
+.mast,footer,.byline,.links{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:12px;font-size:13px}
+.mast{letter-spacing:.12em;border-bottom:2px solid;padding:18px 0}
+h1,h2,p{margin:0}h1,h2,.ask{font-family:var(--serif);text-wrap:pretty}
+.cover{padding:54px 0 38px;display:grid;grid-template-columns:1fr 1fr;gap:6%;align-items:center}
+h1{font-size:clamp(36px,5vw,61px);line-height:1.34;letter-spacing:-.035em}
+em{color:var(--wine);font-style:normal}
+p+p{margin-top:16px}
+nav{display:grid;grid-template-columns:1fr 1fr;gap:0 6%;border-block:1px solid;padding:8px 0}
+nav a{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:11px 0;text-decoration:none;line-height:1.55}
+nav a:nth-child(n+3){border-top:1px solid var(--rule)}
+nav b{display:block;font:600 19px/1.45 Georgia,serif}
+small{display:block;color:var(--quiet);font-size:13px}
+nav em{font-size:14px;white-space:nowrap}
+article{display:grid;grid-template-columns:24% minmax(0,1fr);gap:5%;padding:55px 0 48px;border-bottom:1px solid var(--rule)}
+.byline{align-content:start;align-items:start;flex-direction:column;gap:5px;line-height:1.7}
+.byline strong{font:italic 27px/1.28 Georgia,serif;color:var(--wine)}
+.byline a{margin-top:12px;color:var(--quiet);text-decoration:none}
+h2{font-size:clamp(26px,3vw,35px);line-height:1.4;margin-bottom:22px}
+.ask{margin:26px 0 18px;border-left:3px solid var(--wine);padding:0 0 0 18px;font-size:20px;line-height:1.75}
+.ask span{color:var(--wine);display:block;font:13px/2 'PingFang SC',sans-serif;letter-spacing:.08em}
+.links{justify-content:flex-start;gap:6px 22px;color:var(--quiet)}
+footer{color:var(--quiet);padding:22px 0 48px}
+@media(max-width:800px){
+.cover,article,nav{grid-template-columns:1fr;gap:0}
+.cover{padding:30px 0}.cover div{margin-top:20px}
+nav a:nth-child(2){border-top:1px solid var(--rule)}
+nav a{padding:9px 0}nav b{font-size:18px}
+article{padding:31px 0}.byline{display:grid;grid-template-columns:1fr auto;gap:2px;margin-bottom:16px}
+.byline strong{font-size:22px}.byline a{grid-column:2;grid-row:1;margin:0}
+.byline small{grid-column:1/-1}.ask{font-size:19px}
+body{font-size:16px}.mast{font-size:12px}
+}
+@media print{body{font-size:11pt}.byline a,footer a{display:none}article{display:block;padding:16px 0}
+h2,.byline{break-after:avoid}.ask{break-inside:avoid}}
+</style></head>
+<body><header><div class="mast"><b>跨年笔记　/　十个人的 2026</b><time>2026 → 2027</time></div>
+<div class="cover"><h1>十个人的判断，<br><em>从今年到明年</em></h1>
+<div><p>威利森回看年初的预测，承认自己低估了编程工具的进步。苏莱曼给出了更大胆的时间表。阿莫代伊则追问，当机器能承担越来越多的工作，人怎样看待自己的价值？</p>
+<p>从实验室、球场到写字台，十个人谈起改变他们想法的经历，以及他们至今仍相信的事。</p></div></div>
+<nav id="contents" aria-label="人物目录"><a href="#p0"><span><b>Simon Willison</b><small>Django 联合创作者、程序员</small></span><em>效率 ↓</em></a><a href="#p1"><span><b>Mustafa Suleyman</b><small>微软 AI 负责人</small></span><em>预测 ↓</em></a><a href="#p2"><span><b>Dario Amodei</b><small>Anthropic 联合创始人</small></span><em>工作 ↓</em></a><a href="#p3"><span><b>Jin Li</b><small>遗传学家、复旦大学校长</small></span><em>学习 ↓</em></a><a href="#p4"><span><b>Sally Kornbluth</b><small>细胞生物学家、MIT 校长</small></span><em>好奇心 ↓</em></a><a href="#p5"><span><b>William Contreras</b><small>密尔沃基酿酒人队捕手</small></span><em>成败 ↓</em></a><a href="#p6"><span><b>Conan O’Brien</b><small>喜剧演员、主持人</small></span><em>运气 ↓</em></a><a href="#p7"><span><b>Sundar Pichai</b><small>Google 与 Alphabet 首席执行官</small></span><em>选择 ↓</em></a><a href="#p8"><span><b>Maria Popova</b><small>作家、《The Marginalian》主理人</small></span><em>注意力 ↓</em></a><a href="#p9"><span><b>Anne Carson</b><small>诗人、古典学者</small></span><em>他人 ↓</em></a></nav></header>
+<main><article id="p0">
+    <div class="byline"><strong>Simon Willison</strong><small>Django 联合创作者、程序员</small><a href="#contents">目录 ↑</a></div>
+    <div><h2>编程智能体好用之后，他把多年的新年决心倒了过来</h2><p>威利森往年给自己的目标一直是少开新项目，先完成手上的事。这个愿望年年落空。到了 2026 年，他干脆放开限制，想做多少项目就试多少。他判断，2025 年 11 月发布的两款模型让编程智能体跨过了一道门槛，可靠性终于足以支撑日常工作。</p>
+<p>这场实验一度让他睡得更少。只要智能体闲着，他就觉得浪费了时间。他先用 Python 做了一个 JavaScript 解释器，又做了一个 WebAssembly 运行时。等他回头打量那个缓慢、漏洞不少、还没做完的解释器，他给自己的回答很干脆，世界大概用不着它。做完这些项目，他那股非得让 AI 一直忙着的冲动反倒消退了。</p>
+<p>9 月复盘年初的预测时，他觉得自己当初把目标定得太保守了。他预言大模型能写好代码会成为公认的事实，在他看来，这一点已经实现。他还预言编程智能体会遭到劫持，引发造成现实经济损失的重大事故。截至演讲当天，他认为自己预想的那种事故尚未发生。</p>
+<p>威利森把这一年的实践归纳为一句话，胆子再大一点。按他的经验，只有不断尝试更难的项目，直到工具真的做不到，才摸得清它的能力边界。至于同时开这么多项目是否明智，他在这次复盘中仍然保留了疑问。</p>
+    <div class="ask"><span>写给 2027 的问题 · 编者提问</span>2026年你让ai完成的哪一项任务，真正触碰到了问题的边界？</div>
+    <div class="links"><a href="https://simonwillison.net/2026/Sep/27/2026-in-llms-so-far/" target="_blank" rel="noopener noreferrer">9 月 27 日 · 本人阶段复盘 ↗</a></div></div></article>
+<article id="p1">
+    <div class="byline"><strong>Mustafa Suleyman</strong><small>微软 AI 负责人</small><a href="#contents">目录 ↑</a></div>
+    <div><h2>他预计，AI 接手多数任务的速度会快于岗位消失的速度</h2><p>12 月 30 日，苏莱曼发布了对未来十二个月的 15 项个人预测。他为几种变化给出了不同的时间表，也明确写出了哪些发展让他兴奋，哪些需要尽快受到限制。以下选取其中五项。</p>
+<p>知识工作方面，他维持了年初的判断。到 2027 年 8 月，AI 将有能力完成律师、会计、项目经理等主要在电脑前工作的人所承担的多数任务。他预计，由此引发的岗位流失会在五年甚至更长时间里逐步发生。</p>
+<p>医疗方面，他预计 AI 的诊断能力将超过顶尖医生组成的团队。开发者将能通过接口使用这些能力，而多数医疗系统还来不及把它们用于日常诊疗。他对生物研究也作了相似的预测。AI 产生候选方案的速度会超过实验室的验证速度，动物研究和患者研究仍要花上数年。按他的判断，最紧缺的环节将从提出想法转向验证想法。</p>
+<p>在机器人领域，他预计 2027 年人形机器人出货量将超过 10 万台，大部分由中国制造，主要用于工厂和仓库。他认为，自动化对发展中国家劳动者的影响尤其容易被低估。</p>
+<p>他还预言，会出现能自主经营公司、赚钱并用收入购买算力的智能体。一旦系统能自行负担运行费用，人类就更难通过切断经费让它停下来。他明确主张禁止这种能自行创收、维持自身运转的智能体。</p>
+    <div class="ask"><span>写给 2027 的问题 · 编者提问</span>到 2027 年底，我的工作中有哪些任务已经交给 AI，岗位本身又发生了什么变化？</div>
+    <div class="links"><a href="https://x.com/mustafasuleyman/status/2137942334503370810" target="_blank" rel="noopener noreferrer">12 月 30 日 · 预测原帖 ↗</a><a href="https://www.reddit.com/r/singularity/comments/1yx4tsu/mustafa_suleyman_microsoft_ai_15_predictions_for/" target="_blank" rel="noopener noreferrer">十五项预测文字转载 ↗</a><a href="https://news.sky.com/story/critical-infrastructure-will-be-attacked-in-2027-microsoft-ai-exec-warns-13628808" target="_blank" rel="noopener noreferrer">12 月 31 日 · Sky News 报道 ↗</a></div></div></article>
+<article id="p2">
+    <div class="byline"><strong>Dario Amodei</strong><small>Anthropic 联合创始人</small><a href="#contents">目录 ↑</a></div>
+    <div><h2>AI 越能创造经济价值，人该怎样看待自己的价值？</h2><p>阿莫代伊在一月的长文中写到电影《超时空接触》。有人问女主角，如果只能向外星文明提一个问题，她想问什么？她想知道，对方究竟怎样熬过技术飞速发展的青春期，避免毁掉自己。阿莫代伊说，他也很想听到那个答案。他担心，人类即将获得巨大的力量，现有的社会、政治和技术制度却未必成熟到能驾驭它。</p>
+<p>谈到就业，他对沿用以往技术革命的经验持保留态度。过去的冲击往往只波及人类能力的一部分，人还可以转去做别的事。如果 AI 同时胜任许多不同类型的工作，这条出路就会变窄。历史上人类总能从冲击中恢复，在他看来，仍不足以保证这一次也会如此。</p>
+<p>至于人能否继续找到生活的意义，他的回答乐观得多。他认为，人从来就无需在某件事上位居世界第一，才有理由去做它。一个真正喜爱的故事或一项愿意长期投入的计划，可以给人很长久的目标感。他认为社会需要完成的转变，是逐渐解除经济产出与自我价值、人生意义之间的绑定。</p>
+    <div class="ask"><span>写给 2027 的问题 · 编者提问</span>假如从明天起，再也没有人给这件事打分或付费，我还会愿意做其中的哪一部分？</div>
+    <div class="links"><a href="https://darioamodei.com/essay/the-adolescence-of-technology" target="_blank" rel="noopener noreferrer">1 月 · 本人长文《技术的青春期》 ↗</a></div></div></article>
+<article id="p3">
+    <div class="byline"><strong>Jin Li</strong><small>遗传学家、复旦大学校长</small><a href="#contents">目录 ↑</a></div>
+    <div><h2>研究做得更快，选题却可能越来越相似</h2><p>复旦有两千多名新生参与了关于大学教育的问卷调查，近八成参与者已经养成使用 AI 的习惯。金力在开学典礼上读出一位学生的回答。学生把学习的重点归纳为三种能力，能把含糊的需求说清楚，能识别 AI 的错误，也敢在不确定中做决定并承担后果。</p>
+<p>金力从学习过程解释了为什么这些能力需要亲自练习。老师讲授知识时，学生也在逐步建立自己的思维方式和价值判断。信息可以快速取得，判断力要在这个过程中慢慢形成。因此，他鼓励学生尽早进实验室，先遇到具体困难，再决定自己需要学什么、怎么学。</p>
+<p>他还提醒，AI 可能偏向资料丰富的领域。研究者各自提高了效率，选题却可能越来越集中，进而削弱创新的多样性。他希望学生主动去碰少有人研究的问题，也有意识地离开 AI，去体验校园生活、与人交往。他把这种主动离线的能力看作年轻人发展个性、成为有趣的人的一部分。</p>
+    <div class="ask"><span>写给 2027 的问题 · 编者提问</span>今年有哪个重要问题，是我离开屏幕、跟人一起做事之后才发现的？</div>
+    <div class="links"><a href="https://shmc.fudan.edu.cn/news/2026/0906/c1891a150292/page.htm" target="_blank" rel="noopener noreferrer">9 月 6 日 · 复旦大学开学演讲全文 ↗</a></div></div></article>
+<article id="p4">
+    <div class="byline"><strong>Sally Kornbluth</strong><small>细胞生物学家、MIT 校长</small><a href="#contents">目录 ↑</a></div>
+    <div><h2>好奇心给人快乐，也让人舍得放下旧答案</h2><p>一位熟悉高等教育困境的记者采访科恩布卢思，觉得她兴致高得难以解释。她在毕业典礼上笑说，记者毕竟没有每天见到她。接着她给出了自己的解释。在 MIT 的走廊里，碰见的人总想讲讲手头正在做的事，而那些事一次次让她惊叹。</p>
+<p>她常问世界各地的校友，MIT 怎样改变了他们的人生。她听到的共同之处，是曾经和一群有相似兴趣与追求的人一起生活、一起工作。在她看来，同伴之间会互相提高对工作的要求，连一次走廊里的偶遇都可能让人重新认识某个问题。</p>
+<p>她借惠特曼对科学精神的描述，解释自己推崇怎样的严谨。人可以有把握，也要留有余地，证据反驳原有观点时就要肯放手。她希望毕业生向社会讲清楚，满足好奇心本身有乐趣，由好奇心驱动的基础研究也会产生新知识，甚至让一些致命的癌症变得可以治疗。</p>
+    <div class="ask"><span>写给 2027 的问题 · 编者提问</span>最近一次我因为好奇而追问了半小时，聊的是什么？对方是谁？</div>
+    <div class="links"><a href="https://news.mit.edu/2026/sally-kornbluth-charge-class-2026-0528" target="_blank" rel="noopener noreferrer">5 月 28 日 · MIT 校长致辞 ↗</a></div></div></article>
+<article id="p5">
+    <div class="byline"><strong>William Contreras</strong><small>密尔沃基酿酒人队捕手</small><a href="#contents">目录 ↑</a></div>
+    <div><h2>四场失利，能给一支球队判定上限吗？</h2><p>上一季，密尔沃基酿酒人队在季后赛被对手连赢四场。孔特雷拉斯听见有人断言，这批球员凑在一起，赢不了世界大赛。到了 2026 年 10 月，他在给球迷的信里反驳了这个判断。他加盟以来，球队四个赛季的常规赛胜场依次为 92、93、97、103。对他来说，这支球队一直在进步，也有能力争冠。</p>
+<p>他的理由藏在棒球漫长的赛历里。冬天，球员集中修正几个小问题，球队补进新人，年轻球员也许又长进了一点。春天一起训练，夏天才看得出这些调整的效果。秋天如果没能如愿，到了冬天还可以再做一遍。</p>
+<p>他尤其看重那次被横扫的经历。经历过失望和心碎，球员已经知道最难受的滋味，再上场时反而敢放手去打。他把球队如今的无畏归功于此前走过的弯路。在他看来，四场球只是一个短故事，棒球要讲的是一个长故事。</p>
+    <div class="ask"><span>写给 2027 的问题 · 编者提问</span>今年最受挫的那一周，有没有让你忘了自己这三年来在哪些方面进步了？</div>
+    <div class="links"><a href="https://www.theplayerstribune.com/william-contreras-mlb-baseball-milwaukee-brewers-world-series" target="_blank" rel="noopener noreferrer">10 月 22 日 · 致球迷的信 ↗</a></div></div></article>
+<article id="p6">
+    <div class="byline"><strong>Conan O’Brien</strong><small>喜剧演员、主持人</small><a href="#contents">目录 ↑</a></div>
+    <div><h2>愿有一天，哈佛学历成为你最不值一提的事</h2><p>奥布莱恩在 1985 年从哈佛毕业。四十多年后回到母校，他仍记得自己当年有多骄傲。他知道学生们为这张文凭付出了多少，也祝愿他们将来拥有足够丰富的人生，以至于旁人讲起他们时，哈佛学历只占很小的位置。</p>
+<p>他用一手好牌来形容成功里容易被忽略的运气。人很容易把拿到好牌归功于自己聪明。他说，多年来一直和这种本能较劲，让自己保持了清醒。他把自己的成就归功于很多人的才华和运气。当天，他还代表已故的祖辈接受了荣誉学位。那位老人在七年级就离校帮忙养家，后来在伍斯特当交通警察。</p>
+<p>在他眼里，智能手机加重了人们对自我的过度关注。他希望毕业生把眼光放到身边的人和偶然发生的事情上。无论是已经结识和今后才会结识的朋友，还是耀眼的成功与惨痛的失败，都会继续塑造一个人。共同生活、即兴而为和认真保持谦逊，是他认为自己活得丰富的三个原因。</p>
+    <div class="ask"><span>写给 2027 的问题 · 编者提问</span>今年我最得意的一件事里，谁的贡献被我在讲述时省掉了？</div>
+    <div class="links"><a href="https://news.harvard.edu/gazette/story/2026/05/obriens-word-of-wisdom-humility/" target="_blank" rel="noopener noreferrer">5 月 28 日 · 哈佛校报演讲报道 ↗</a></div></div></article>
+<article id="p7">
+    <div class="byline"><strong>Sundar Pichai</strong><small>Google 与 Alphabet 首席执行官</small><a href="#contents">目录 ↑</a></div>
+    <div><h2>人生里真正需要一次选对的时刻，比想象中少</h2><p>皮查伊在斯坦福读书时，一个周三早晨，同学帕特突然提议开车去拉斯维加斯。此前从没逃过课的他答应了。翻山时下起雪，他第一次见到雪，伸手去接，惊讶于雪花的柔软。帕特停下车，让他下去看。两人第二天就往回开，似乎没人发现他们缺了课。皮查伊第一次意识到，偶尔放松一点，天也塌不下来。</p>
+<p>他记得毕业时的自己总觉得，每一个决定都要做对。多年后，他把选择分成了两类。选择伴侣、是否组建家庭、重大的职业转向，值得花时间慎重考虑。第一份工作、下一座城市、要不要和朋友出趟远门，这些选择会丰富人生，却很少能单独决定一生的走向。</p>
+<p>他自己的职业计划也变过。原本想读完博士、进入学界，后来因为需要尽早工作，他离开博士项目，转而完成硕士学位。离校十年后，他仍一度觉得方向不对。他把这段经历讲给毕业生，鼓励他们重新看待眼前的限制，选择乐观，也主动靠近那些值得花时间解决的难题。</p>
+    <div class="ask"><span>写给 2027 的问题 · 编者提问</span>眼下哪一个让我辗转反侧的决定，其实试过三个月还可以改？</div>
+    <div class="links"><a href="https://news.stanford.edu/stories/2026/06/commencement-address-google-ceo-sundar-pichai" target="_blank" rel="noopener noreferrer">6 月 14 日 · 斯坦福大学演讲全文 ↗</a></div></div></article>
+<article id="p8">
+    <div class="byline"><strong>Maria Popova</strong><small>作家、《The Marginalian》主理人</small><a href="#contents">目录 ↑</a></div>
+    <div><h2>注意力的去向，比履历更能说明一个人是谁</h2><p>经营《The Marginalian》满二十年，波波娃在 12 月 28 日照例整理年度选文。她把自己最投入地写下的文章，与读者最投入地阅读的文章放在一起。两份清单从来没有完全重合。她喜欢这点差异，因为每个人都带着自己对美好生活的理解，决定把注意力放在哪里。</p>
+<p>她说，回头看才容易辨认出生活里的规律。注意力的质量和方向塑造了一个人的生活。一个人愿意长久注视什么，比他对自己的种种宣言、简介和履历加起来更能说明他是谁。</p>
+<p>在十月的二十周年随笔中，她把这种回望写得更私人。曾经犯下大错、把恐惧误认作爱的自己，如今读来竟像陌生人。她从第一本书的前二十章各取首页，用旧字句重新组合出今天想听的忠告。她从这个过程里看到，人生也能像语言一样重新组合。对曾经的自己，人可以同时怀有怜惜、告别的悲伤和已经改变的喜悦。</p>
+    <div class="ask"><span>写给 2027 的问题 · 编者提问</span>如果只凭过去一年的日历、相册和聊天记录来认识我，别人会以为我最爱什么？</div>
+    <div class="links"><a href="https://www.themarginalian.org/2026/12/28/best-of-2026/" target="_blank" rel="noopener noreferrer">12 月 28 日 · 年度回顾 ↗</a><a href="https://www.themarginalian.org/2026/10/18/refiguring/" target="_blank" rel="noopener noreferrer">10 月 18 日 · 二十周年随笔 ↗</a></div></div></article>
+<article id="p9">
+    <div class="byline"><strong>Anne Carson</strong><small>诗人、古典学者</small><a href="#contents">目录 ↑</a></div>
+    <div><h2>从荷马笔下的“某个人”，到门外的“谁”</h2><p>卡森的诺贝尔文学奖演讲从一个很短的希腊词 tis 展开。它既能指向一个身份未明的人，也能引出“谁”这个问题。她回到《伊利亚特》第二十一卷，讲特洛伊王子吕卡翁第二次落入阿喀琉斯手中的遭遇。一个在别人眼里只是“某个人”的人，对自己的生命有着无比强烈的眷恋。</p>
+<p>卡森坦言，自己心底也相信自己是世界上最重要的人。她把每个人随身带着的私人生活形容成一个小隔间。演讲里，她一再把视线移向这个隔间之外，追问刀尖所指的是谁，岸边扎营的是谁，前来请求赎身的又是谁。</p>
+<p>她还讲起冰岛海边的一个清晨。两只鸭子漂过平静如玻璃的海面，看上去纹丝不动，却又分明从东向西游。她觉得整个时空仿佛都被它们牵着走了。她把这个瞬间与荷马笔下那些无名的人并置，写他们怎样存在于比自身辽阔得多的关系之中。演讲以一连串关于“谁”的短句收尾，把这个疑问留给听众。</p>
+    <div class="ask"><span>写给 2027 的问题 · 编者提问</span>最近我用一个标签概括了谁？如果当面坐下来，我最想听对方讲哪段经历？</div>
+    <div class="links"><a href="https://www.nobelprize.org/prizes/literature/2026/carson/lecture/" target="_blank" rel="noopener noreferrer">12 月 · 诺贝尔文学奖演讲《Kinds of Who》 ↗</a></div></div></article>
+</main>
+<footer><span>正文为十位作者或受访者在 2026 年公开表达的观点摘要。每节末尾的问题由编者拟写。</span><a href="#contents">回到目录 ↑</a></footer></body></html>
